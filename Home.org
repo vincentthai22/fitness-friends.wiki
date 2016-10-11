@@ -1,6 +1,6 @@
 **Current Specifications for Expandable List**
 
-Java 1.8
+Java 8
 
 Android API 24
 
