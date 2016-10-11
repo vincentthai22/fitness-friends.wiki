@@ -1,0 +1,8 @@
+Outline
+
+The expandable list contains the main option headers such as profile, etc. as tabs.
+Sub-options will lead to various pages that contain information relevant to the sub-option.
+
+TODO
+
+Make the sub-option pages.
